@@ -1,0 +1,16 @@
+1.Kör main.py två gånger. Blir de första tio värdena likadana? Nej de första tio värdena blir olika varje gång eftersom det slumpmässas.
+2.Ändra antalet genererade värden från 100 till 20. Vad ska len(data) visa? Kontrollera. "len(analyze_data)" visar 20 eftersom programmet skapar 20 slumpmässiga värden istället för 100.
+3.Ändra intervallet till 50–60. Kontrollera att de genererade värdena ligger inom intervallet. Ja alla värden ligger mellan 50 och 60
+4.Återställ därefter till 100 värden mellan 0 och 100. Klart
+
+4.Kör programmet och kontrollera att histogrammet öppnas. Ändra bins från 10 till 5 och sedan 20. Vad ändras i bilden och eventuellt i datamängden?
+När det är bins=10 så är det uppdelat så är det uppdelat i 10 olika staplar, bins=5 så är det 5 staplar, bins=2o så är det 20 olika staplar.
+
+5.Generera 1 000 värden i stället för 100. Beskriv vad som förändras i histogrammets utseende.
+Utseendet ändras inte så mycket utan det är antalet personer som ändras vilket, staplarna visar inte antalen utan bara statistiken därför är det ungefär samma.
+
+6.Ändra intervallet från 0-100 till 0-10. Vad händer med x-axeln? (återställ sen till 100 värden mellan 0 och 100 samt till 10 stapelintervall).
+
+
+
+
