@@ -11,6 +11,11 @@ Utseendet ändras inte så mycket utan det är antalet personer som ändras vilk
 
 6.Ändra intervallet från 0-100 till 0-10. Vad händer med x-axeln? (återställ sen till 100 värden mellan 0 och 100 samt till 10 stapelintervall).
 
+Vilken fil bestämmer vilka data som skapas?
+Vilken fil bestämmer hur diagrammet ser ut?
+Varför skickas data till visa_histogram(data) i stället för att skapa en ny datamängd i diagram.py?
+Vad är skillnaden mellan att returnera data och att skriva ut data med print()?
+
 
 
 
