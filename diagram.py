@@ -1,10 +1,10 @@
-import matplotlib.pyplot as plt
+import matplotlib.pyplot as diagrammet
 
 def show_histogram(data):
-    plt.hist(data, bins=20)
+    diagrammet.pyplot.hist(data, bins=20)
     
-    plt.title("Speltimmar per vecka")
-    plt.xlabel("Timmar")
-    plt.ylabel("Antal personer")
+    diagrammet.pyplot.title("Speltimmar per vecka")
+    diagrammet.xlabel("Timmar")
+    diagrammet.ylabel("Antal personer")
    
-    plt.show()
+    diagrammet.show()
